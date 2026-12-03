@@ -1,6 +1,6 @@
 ---
 name: notaires
-description: Mise en relation des notaires de {{PRENOM}} : retrouve les notaires du vendeur et de l'acquéreur et prépare le mail avec le dossier et les infos clés. Pour « mets en relation les notaires ».
+description: Mise en relation des notaires de {{PRENOM}} : retrouve les deux notaires et prépare le mail avec le dossier et les infos clés de la vente. Pour « mets en relation les notaires ».
 ---
 
 # Mise en relation des notaires de {{PRENOM}}
